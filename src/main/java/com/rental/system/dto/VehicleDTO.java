@@ -1,0 +1,70 @@
+package com.rental.system.dto;
+
+import lombok.Data;
+
+import java.math.BigDecimal;
+
+@Data
+public class VehicleDTO {
+    private Long id;
+    private String vehicleNo;
+    private String plateNumber;
+    private String vin;
+    private String brand;
+    private String model;
+    private String type;
+    private Boolean isNewEnergy;
+    private String color;
+    private BigDecimal dailyRate;
+    private Integer mileage;
+    private Integer nextServiceMileage;
+    private String location;
+    private String status;
+    /**
+     * 当前保险公司
+     */
+    private String insuranceCompany;
+    /**
+     * 保险到期日期（yyyy-MM-dd）
+     */
+    private String insuranceExpiry;
+
+    /**
+     * 上次保养日期（yyyy-MM-dd）
+     */
+    private String lastService;
+
+    /**
+     * 购置日期（yyyy-MM-dd）
+     */
+    private String purchaseDate;
+
+    /**
+     * 购置成本
+     */
+    private BigDecimal purchaseCost;
+
+    /**
+     * 预计使用年限（年）
+     */
+    private Integer expectedYears;
+
+    /**
+     * 电池容量(kWh)
+     */
+    private BigDecimal batteryCapacity;
+
+    /**
+     * 电池健康度(%)
+     */
+    private Integer batteryHealth;
+
+    /**
+     * 最大续航(km)
+     */
+    private Integer maxRange;
+    /**
+     * 车辆图片相对路径，逗号分隔
+     */
+    private String imagePaths;
+}
